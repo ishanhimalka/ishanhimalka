@@ -15,4 +15,5 @@ Full-stack engineer with 5+ years building and shipping production web and mobil
 **Data & cloud:** MongoDB, MySQL, Firebase, AWS (EC2, S3, Lambda), Docker, GitHub Actions
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/ishan-himalka-7b6678196/) · [Portfolio](https://ishanhimalka.github.io) · ishnahimalkafive@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ishan-himalka-7b6678196/) · [Portfolio](https://ishanhimalka.github.io) · ishanhimalkajb@gmail.com
+
